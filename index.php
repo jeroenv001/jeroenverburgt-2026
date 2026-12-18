@@ -12,7 +12,15 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 </head>
 <body <?php body_class(); ?> style="margin:0">
 <?php wp_body_open(); ?>
-<?php include get_template_directory() . ( jv_is_en() ? '/parts/content-en.php' : '/parts/content-nl.php' ); ?>
+<?php
+// Zet op false om de volledige website terug te tonen.
+$jv_onderhoud = true;
+if ( $jv_onderhoud ) {
+	include get_template_directory() . '/parts/onderhoud.php';
+} else {
+	include get_template_directory() . ( jv_is_en() ? '/parts/content-en.php' : '/parts/content-nl.php' );
+}
+?>
 <?php wp_footer(); ?>
 </body>
 </html>
