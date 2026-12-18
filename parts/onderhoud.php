@@ -12,7 +12,7 @@
 <main style="flex: 1; padding: 64px 0 72px">
 <div class="wrap">
 <div style="max-width: 720px">
-<h1 style="margin: 0 0 14px; font-size: clamp(28px, 3.6vw, 40px); font-weight: 800; line-height: 1.15; color: #212E28">Mijn nieuwe website is <span style="color: #FF0000">in de maak</span>.</h1>
+<h1 style="margin: 0 0 14px; font-size: clamp(28px, 3.6vw, 40px); font-weight: 800; line-height: 1.15; color: #212E28">Mijn nieuwe website <span style="color: #FF0000">komt eraan</span>.</h1>
 <p style="margin: 0 0 32px; font-size: 18px; color: #4A5650">Binnenkort vind je hier meer over mijn werk. Intussen bereik je me gewoon via onderstaande gegevens.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a class="btn" href="mailto:contact@jeroenverburgt.be" style="background: #FF0000; color: #FFFFFF">contact@jeroenverburgt.be</a>
