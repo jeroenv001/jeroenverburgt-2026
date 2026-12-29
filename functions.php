@@ -20,9 +20,7 @@ add_action( 'wp_head', function () {
 	echo '<link rel="preconnect" href="https://fonts.googleapis.com">' . "\n";
 	echo '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' . "\n";
 	echo "<script>(function(){var m=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(!m&&'IntersectionObserver' in window){document.documentElement.classList.add('js-rv');}})();</script>\n";
-	$desc = jv_is_en()
-		? 'Jeroen Verburgt, Content Marketer & Video. I help SMEs and agencies create content that works, and measure whether it does.'
-		: 'Jeroen Verburgt, Content Marketeer & Video. Ik help kmo’s en bureaus aan content die werkt, en meet of dat ook zo is.';
+	$desc = 'Jeroen Verburgt, Digital Project Management & Video.';
 	echo '<meta name="description" content="' . esc_attr( $desc ) . '">' . "\n";
 	echo '<link rel="alternate" hreflang="nl" href="' . esc_url( home_url( '/' ) ) . '">' . "\n";
 	echo '<link rel="alternate" hreflang="en" href="' . esc_url( home_url( '/en/' ) ) . '">' . "\n";
@@ -30,11 +28,8 @@ add_action( 'wp_head', function () {
 }, 1 );
 
 add_filter( 'document_title_parts', function ( $parts ) {
-	if ( jv_is_en() ) {
-		$parts = array( 'title' => 'Jeroen Verburgt', 'tagline' => 'Content Marketer & Video' );
-	} elseif ( is_front_page() ) {
-		$parts['title'] = 'Jeroen Verburgt';
-		$parts['tagline'] = 'Content Marketeer & Video';
+	if ( jv_is_en() || is_front_page() ) {
+		$parts = array( 'title' => 'Jeroen Verburgt', 'tagline' => 'Digital Project Management & Video' );
 	}
 	return $parts;
 } );
